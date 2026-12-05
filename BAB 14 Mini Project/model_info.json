@@ -1,0 +1,147 @@
+{
+  "dataset": "Student Performance Factors (2024, Kaggle; sintetis menurut sumber)",
+  "threshold": 68,
+  "features": [
+    "Hours_Studied",
+    "Attendance",
+    "Sleep_Hours",
+    "Previous_Scores",
+    "Tutoring_Sessions"
+  ],
+  "raw_rows": 6607,
+  "clean_rows": 6606,
+  "train_rows": 5284,
+  "test_rows": 1322,
+  "class_counts": {
+    "0": 3599,
+    "1": 3007
+  },
+  "train_counts": {
+    "0": 2879,
+    "1": 2405
+  },
+  "test_counts": {
+    "0": 720,
+    "1": 602
+  },
+  "best_model": "SVM",
+  "best_params": {
+    "Decision Tree": {
+      "model__criterion": "gini",
+      "model__max_depth": 8,
+      "model__min_samples_leaf": 5
+    },
+    "Random Forest": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 5,
+      "model__n_estimators": 200
+    },
+    "SVM": {
+      "model__C": 1,
+      "model__gamma": 0.01,
+      "model__kernel": "rbf"
+    }
+  },
+  "metrics": [
+    {
+      "model": "Decision Tree",
+      "cv_awal": 0.784550503681967,
+      "cv_tuned": 0.830600974865154,
+      "cv_std": 0.012474057566443477,
+      "kombinasi": 12,
+      "detik_tuning": 0.28752307899998186,
+      "accuracy": 0.8184568835098336,
+      "precision_macro": 0.8203900910086477,
+      "recall_macro": 0.813187523071244,
+      "f1_macro": 0.8152564795319459,
+      "roc_auc": 0.8921915374677003,
+      "recall_rendah": 0.8722222222222222,
+      "recall_tinggi": 0.7541528239202658
+    },
+    {
+      "model": "Random Forest",
+      "cv_awal": 0.8429434246827127,
+      "cv_tuned": 0.855358203309945,
+      "cv_std": 0.008956454495918921,
+      "kombinasi": 12,
+      "detik_tuning": 12.616309737000051,
+      "accuracy": 0.840393343419062,
+      "precision_macro": 0.8398593899781124,
+      "recall_macro": 0.8378183831672203,
+      "f1_macro": 0.8386606629012994,
+      "roc_auc": 0.9305924695459578,
+      "recall_rendah": 0.8666666666666667,
+      "recall_tinggi": 0.8089700996677741
+    },
+    {
+      "model": "SVM",
+      "cv_awal": 0.8583495657510938,
+      "cv_tuned": 0.866013573481372,
+      "cv_std": 0.005730109469343821,
+      "kombinasi": 12,
+      "detik_tuning": 6.413755801999969,
+      "accuracy": 0.8547655068078669,
+      "precision_macro": 0.8537251242631978,
+      "recall_macro": 0.853326873385013,
+      "f1_macro": 0.8535180055401662,
+      "roc_auc": 0.9402385566629754,
+      "recall_rendah": 0.8694444444444445,
+      "recall_tinggi": 0.8372093023255814
+    },
+    {
+      "model": "Baseline mayoritas",
+      "cv_awal": null,
+      "cv_tuned": null,
+      "cv_std": null,
+      "kombinasi": 0,
+      "detik_tuning": null,
+      "accuracy": 0.5446293494704992,
+      "precision_macro": 0.2723146747352496,
+      "recall_macro": 0.5,
+      "f1_macro": 0.3525954946131244,
+      "roc_auc": 0.5,
+      "recall_rendah": 1.0,
+      "recall_tinggi": 0.0
+    }
+  ],
+  "confusion_matrix": [
+    [
+      626,
+      94
+    ],
+    [
+      98,
+      504
+    ]
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "scikit-learn": "1.8.0",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "joblib": "1.5.3"
+  },
+  "range": {
+    "Hours_Studied": [
+      1,
+      44
+    ],
+    "Attendance": [
+      60,
+      100
+    ],
+    "Sleep_Hours": [
+      4,
+      10
+    ],
+    "Previous_Scores": [
+      50,
+      100
+    ],
+    "Tutoring_Sessions": [
+      0,
+      8
+    ]
+  }
+}
